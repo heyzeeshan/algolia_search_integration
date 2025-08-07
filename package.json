@@ -1,0 +1,15 @@
+{
+  "name": "algolia-search-homepage",
+  "version": "1.0.0",
+  "description": "A simple search homepage with Algolia integration",
+  "main": "script.js",
+  "scripts": {
+    "start": "live-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "algoliasearch": "^5.35.0"
+  }
+}
